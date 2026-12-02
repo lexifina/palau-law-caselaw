@@ -2,7 +2,7 @@
 
 Decisions of the courts of the Republic of Palau as the Palau Code Commission publishes them on its public Google
 Drive ("Court Cases", linked from <https://palaulaw.gov.pw/>): one Markdown file per decision, one commit per
-decision, dated 12:00 Pacific/Palau on the day the decision gives as decided (`In-force:` trailer). Private
+decision, dated 12:00 Pacific/Palau on the day the decision gives as decided (`In-force:` trailer).
 companion to [lexifina/palau-law](https://github.com/lexifina/palau-law).
 
 | Folder | What it holds |

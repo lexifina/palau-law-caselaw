@@ -2,7 +2,7 @@ The decisions come from the Palau Code Commission and its Publication And Law Ac
 the Code Commission's public Google Drive, https://drive.google.com/drive/folders/1o9b7uIAaNl7qj_yfILpbgstBp6nW90Ox,
 linked from https://palaulaw.gov.pw/ ("free, open, and reliable access to the laws of the Republic of Palau";
 "for informational purposes only and do not constitute official legal advice"). No licence to republish is given;
-this repository is private.
+this repository is published for free, non-commercial public access. 
 
 Changes made by Lexifina: each decision was converted from its PDF text layer to Markdown, with the running head
 removed; protected decisions were left out. The wording was not changed.
